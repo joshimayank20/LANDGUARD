@@ -1,0 +1,13 @@
+{
+  "name": "LANDGUARD — Landslide Risk Intelligence",
+  "short_name": "LANDGUARD",
+  "description": "Landslide risk intelligence and early warning demonstration for North-East India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#101B2D",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

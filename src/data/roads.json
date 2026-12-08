@@ -1,0 +1,454 @@
+[
+ {
+  "road_id": "NH-10",
+  "name": "Siliguri \u2013 Gangtok (Teesta valley)",
+  "state": "Sikkim",
+  "path": [
+   [
+    26.727,
+    88.395
+   ],
+   [
+    26.9,
+    88.47
+   ],
+   [
+    27.06,
+    88.47
+   ],
+   [
+    27.17,
+    88.53
+   ],
+   [
+    27.25,
+    88.59
+   ],
+   [
+    27.331,
+    88.614
+   ]
+  ],
+  "status": "Blocked",
+  "importance": "National lifeline",
+  "population_served": 410000,
+  "vulnerable_km": 11.4,
+  "active_blockages": 2,
+  "nearest_incident_km": 3.9,
+  "nearby_settlements": [
+   "Gangtok",
+   "Pakyong",
+   "Namchi"
+  ],
+  "risk_level": "Critical",
+  "estimated_clearance_hrs": 18,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-310A",
+  "name": "Gangtok \u2013 Mangan \u2013 Chungthang",
+  "state": "Sikkim",
+  "path": [
+   [
+    27.331,
+    88.614
+   ],
+   [
+    27.42,
+    88.56
+   ],
+   [
+    27.509,
+    88.529
+   ],
+   [
+    27.603,
+    88.645
+   ]
+  ],
+  "status": "Partially open",
+  "importance": "Strategic / border",
+  "population_served": 42000,
+  "vulnerable_km": 36.4,
+  "active_blockages": 1,
+  "nearest_incident_km": 2.6,
+  "nearby_settlements": [
+   "Mangan",
+   "Gangtok",
+   "Pakyong"
+  ],
+  "risk_level": "Moderate",
+  "estimated_clearance_hrs": 6,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-6",
+  "name": "Shillong \u2013 Jowai \u2013 Silchar",
+  "state": "Meghalaya",
+  "path": [
+   [
+    25.579,
+    91.893
+   ],
+   [
+    25.45,
+    92.2
+   ],
+   [
+    25.27,
+    92.45
+   ],
+   [
+    25.05,
+    92.58
+   ],
+   [
+    24.833,
+    92.779
+   ]
+  ],
+  "status": "Partially open",
+  "importance": "National lifeline",
+  "population_served": 520000,
+  "vulnerable_km": 37.7,
+  "active_blockages": 1,
+  "nearest_incident_km": 2.4,
+  "nearby_settlements": [
+   "Jowai",
+   "Silchar",
+   "Shillong"
+  ],
+  "risk_level": "Moderate",
+  "estimated_clearance_hrs": 6,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-27",
+  "name": "Lumding \u2013 Haflong \u2013 Silchar",
+  "state": "Assam",
+  "path": [
+   [
+    25.75,
+    93.17
+   ],
+   [
+    25.42,
+    93.06
+   ],
+   [
+    25.169,
+    93.017
+   ],
+   [
+    24.99,
+    92.87
+   ],
+   [
+    24.833,
+    92.779
+   ]
+  ],
+  "status": "Blocked",
+  "importance": "National lifeline",
+  "population_served": 380000,
+  "vulnerable_km": 27.9,
+  "active_blockages": 2,
+  "nearest_incident_km": 2.0,
+  "nearby_settlements": [
+   "Haflong",
+   "Silchar",
+   "Diphu"
+  ],
+  "risk_level": "Critical",
+  "estimated_clearance_hrs": 24,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-13",
+  "name": "Bhalukpong \u2013 Bomdila \u2013 Sela \u2013 Tawang",
+  "state": "Arunachal Pradesh",
+  "path": [
+   [
+    27.01,
+    92.64
+   ],
+   [
+    27.264,
+    92.424
+   ],
+   [
+    27.5,
+    92.1
+   ],
+   [
+    27.586,
+    91.859
+   ]
+  ],
+  "status": "Restricted",
+  "importance": "Strategic / border",
+  "population_served": 95000,
+  "vulnerable_km": 32.3,
+  "active_blockages": 1,
+  "nearest_incident_km": 8.2,
+  "nearby_settlements": [
+   "Tawang",
+   "Bomdila",
+   "Tezpur"
+  ],
+  "risk_level": "High",
+  "estimated_clearance_hrs": 10,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-2",
+  "name": "Kohima \u2013 Imphal",
+  "state": "Nagaland",
+  "path": [
+   [
+    25.675,
+    94.109
+   ],
+   [
+    25.45,
+    94.08
+   ],
+   [
+    25.269,
+    94.021
+   ],
+   [
+    25.0,
+    93.98
+   ],
+   [
+    24.817,
+    93.937
+   ]
+  ],
+  "status": "Open",
+  "importance": "National lifeline",
+  "population_served": 640000,
+  "vulnerable_km": 36.8,
+  "active_blockages": 0,
+  "nearest_incident_km": 13.1,
+  "nearby_settlements": [
+   "Senapati",
+   "Imphal",
+   "Kohima"
+  ],
+  "risk_level": "Low",
+  "estimated_clearance_hrs": 0,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-37",
+  "name": "Imphal \u2013 Noney \u2013 Jiribam",
+  "state": "Manipur",
+  "path": [
+   [
+    24.817,
+    93.937
+   ],
+   [
+    24.86,
+    93.62
+   ],
+   [
+    24.83,
+    93.3
+   ],
+   [
+    24.8,
+    93.12
+   ]
+  ],
+  "status": "Blocked",
+  "importance": "State connector",
+  "population_served": 210000,
+  "vulnerable_km": 23.7,
+  "active_blockages": 2,
+  "nearest_incident_km": 2.6,
+  "nearby_settlements": [
+   "Noney",
+   "Imphal",
+   "Tamenglong"
+  ],
+  "risk_level": "Critical",
+  "estimated_clearance_hrs": 36,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-306",
+  "name": "Silchar \u2013 Kolasib \u2013 Aizawl",
+  "state": "Mizoram",
+  "path": [
+   [
+    24.833,
+    92.779
+   ],
+   [
+    24.224,
+    92.676
+   ],
+   [
+    23.9,
+    92.7
+   ],
+   [
+    23.727,
+    92.718
+   ]
+  ],
+  "status": "Partially open",
+  "importance": "National lifeline",
+  "population_served": 450000,
+  "vulnerable_km": 12.9,
+  "active_blockages": 1,
+  "nearest_incident_km": 9.9,
+  "nearby_settlements": [
+   "Kolasib",
+   "Silchar",
+   "Aizawl"
+  ],
+  "risk_level": "Moderate",
+  "estimated_clearance_hrs": 6,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-8",
+  "name": "Agartala \u2013 Ambassa \u2013 Churaibari",
+  "state": "Tripura",
+  "path": [
+   [
+    23.832,
+    91.287
+   ],
+   [
+    23.93,
+    91.85
+   ],
+   [
+    24.37,
+    92.17
+   ],
+   [
+    24.43,
+    92.25
+   ]
+  ],
+  "status": "Open",
+  "importance": "National lifeline",
+  "population_served": 590000,
+  "vulnerable_km": 12.6,
+  "active_blockages": 0,
+  "nearest_incident_km": 12.2,
+  "nearby_settlements": [
+   "Ambassa",
+   "Dharmanagar",
+   "Agartala"
+  ],
+  "risk_level": "Low",
+  "estimated_clearance_hrs": 0,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-415",
+  "name": "Itanagar \u2013 Banderdewa",
+  "state": "Arunachal Pradesh",
+  "path": [
+   [
+    27.084,
+    93.605
+   ],
+   [
+    27.05,
+    93.7
+   ],
+   [
+    27.1,
+    93.83
+   ]
+  ],
+  "status": "Open",
+  "importance": "State connector",
+  "population_served": 160000,
+  "vulnerable_km": 29.8,
+  "active_blockages": 0,
+  "nearest_incident_km": 11.4,
+  "nearby_settlements": [
+   "Itanagar",
+   "Ziro",
+   "Tezpur"
+  ],
+  "risk_level": "Low",
+  "estimated_clearance_hrs": 0,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-40",
+  "name": "Shillong \u2013 Dawki",
+  "state": "Meghalaya",
+  "path": [
+   [
+    25.579,
+    91.893
+   ],
+   [
+    25.4,
+    91.88
+   ],
+   [
+    25.18,
+    92.02
+   ]
+  ],
+  "status": "Partially open",
+  "importance": "Trade corridor",
+  "population_served": 120000,
+  "vulnerable_km": 7.2,
+  "active_blockages": 1,
+  "nearest_incident_km": 6.2,
+  "nearby_settlements": [
+   "Shillong",
+   "Jowai",
+   "Nongpoh"
+  ],
+  "risk_level": "Moderate",
+  "estimated_clearance_hrs": 6,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ },
+ {
+  "road_id": "NH-702",
+  "name": "Mokokchung \u2013 Wokha connector",
+  "state": "Nagaland",
+  "path": [
+   [
+    26.322,
+    94.513
+   ],
+   [
+    26.2,
+    94.38
+   ],
+   [
+    26.1,
+    94.26
+   ]
+  ],
+  "status": "Open",
+  "importance": "District road",
+  "population_served": 70000,
+  "vulnerable_km": 26.3,
+  "active_blockages": 0,
+  "nearest_incident_km": 12.3,
+  "nearby_settlements": [
+   "Mokokchung",
+   "Wokha",
+   "Zunheboto"
+  ],
+  "risk_level": "Low",
+  "estimated_clearance_hrs": 0,
+  "last_updated": "2026-07-14T06:00:00+05:30"
+ }
+]

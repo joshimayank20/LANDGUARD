@@ -1,0 +1,121 @@
+grid_id,location,latitude,longitude,state,district,rainfall_24h_mm,rainfall_7d_mm,soil_moisture,elevation_m,slope_degrees,land_cover,distance_to_road_km,population_density,historical_landslide_count,landslide_occurred,risk_score,risk_level,last_updated
+SK-ESK-01,Gangtok Central,27.3314,88.6138,Sikkim,East Sikkim,8.6,35.7,37.1,1771,33.8,Open forest,2.01,165,4,false,37,Moderate,2026-07-14T06:00:00+05:30
+SK-ESK-02,Gangtok North slope,27.3526,88.6778,Sikkim,East Sikkim,103.6,432.5,46.5,1871,38.8,Dense forest,1.46,216,7,true,63,High,2026-07-14T06:00:00+05:30
+SK-ESK-03,Gangtok South slope,27.2999,88.6187,Sikkim,East Sikkim,113.8,429.3,67.4,1821,34.8,Open forest,2.36,115,4,true,65,High,2026-07-14T06:00:00+05:30
+SK-NSK-01,Mangan Central,27.509,88.529,Sikkim,North Sikkim,142.4,651.0,77.8,2035,44.0,Barren / rocky,5.44,99,8,true,85,Critical,2026-07-14T06:00:00+05:30
+SK-NSK-02,Mangan North slope,27.5199,88.5564,Sikkim,North Sikkim,105.4,414.2,75.5,1738,43.9,Barren / rocky,5.43,387,9,true,76,Critical,2026-07-14T06:00:00+05:30
+SK-NSK-03,Mangan South slope,27.4909,88.4803,Sikkim,North Sikkim,37.6,152.1,43.3,2081,36.5,Dense forest,2.32,177,5,false,45,Moderate,2026-07-14T06:00:00+05:30
+SK-SSK-01,Namchi Central,27.167,88.364,Sikkim,South Sikkim,31.5,83.0,36.0,1587,30.3,Agriculture / jhum,4.16,294,7,false,42,Moderate,2026-07-14T06:00:00+05:30
+SK-SSK-02,Namchi North slope,27.1789,88.3019,Sikkim,South Sikkim,27.3,81.9,52.2,1402,34.1,Agriculture / jhum,3.67,234,6,false,46,Moderate,2026-07-14T06:00:00+05:30
+SK-SSK-03,Namchi South slope,27.1958,88.4216,Sikkim,South Sikkim,15.9,44.0,68.3,1422,21.1,Agriculture / jhum,1.89,321,1,false,36,Moderate,2026-07-14T06:00:00+05:30
+SK-WSK-01,Gyalshing Central,27.289,88.258,Sikkim,West Sikkim,31.8,91.3,41.1,1717,24.6,Dense forest,2.12,100,3,false,34,Low,2026-07-14T06:00:00+05:30
+SK-WSK-02,Gyalshing North slope,27.2926,88.3218,Sikkim,West Sikkim,102.0,387.5,33.6,1643,25.1,Dense forest,3.37,125,2,false,48,Moderate,2026-07-14T06:00:00+05:30
+SK-WSK-03,Gyalshing South slope,27.2837,88.2303,Sikkim,West Sikkim,87.0,278.7,70.8,1598,35.9,Open forest,2.75,92,7,true,61,High,2026-07-14T06:00:00+05:30
+SK-PKY-01,Pakyong Central,27.239,88.596,Sikkim,Pakyong,31.0,129.6,48.0,1460,25.4,Open forest,0.91,56,4,false,39,Moderate,2026-07-14T06:00:00+05:30
+SK-PKY-02,Pakyong North slope,27.2564,88.6158,Sikkim,Pakyong,21.8,93.2,35.5,1219,33.0,Open forest,1.57,70,4,false,39,Moderate,2026-07-14T06:00:00+05:30
+SK-PKY-03,Pakyong South slope,27.1926,88.6603,Sikkim,Pakyong,134.8,579.5,41.2,1629,23.5,Agriculture / jhum,2.46,115,6,false,64,High,2026-07-14T06:00:00+05:30
+ML-EKH-01,Shillong Central,25.5788,91.8933,Meghalaya,East Khasi Hills,260,820,52.5,1378,29.8,Built-up,3.54,631,6,true,77,Critical,2026-07-14T06:00:00+05:30
+ML-EKH-02,Shillong North slope,25.6446,91.9275,Meghalaya,East Khasi Hills,260,820,67.4,1690,23.2,Built-up,4.81,260,8,true,79,Critical,2026-07-14T06:00:00+05:30
+ML-EKH-03,Shillong South slope,25.5199,91.8552,Meghalaya,East Khasi Hills,232.6,811.8,78.1,1444,23.9,Agriculture / jhum,5.17,48,4,false,76,Critical,2026-07-14T06:00:00+05:30
+ML-WJH-01,Jowai Central,25.45,92.2,Meghalaya,West Jaintia Hills,230.8,669.4,51.2,1314,28.0,Grassland,0.25,227,5,true,73,High,2026-07-14T06:00:00+05:30
+ML-WJH-02,Jowai North slope,25.4993,92.2524,Meghalaya,West Jaintia Hills,176.3,600.8,47.3,1240,24.3,Grassland,0.44,319,4,true,67,High,2026-07-14T06:00:00+05:30
+ML-WJH-03,Jowai South slope,25.4757,92.2363,Meghalaya,West Jaintia Hills,260,820,57.6,1322,26.1,Open forest,4.2,366,4,true,73,High,2026-07-14T06:00:00+05:30
+ML-WGH-01,Tura Central,25.514,90.22,Meghalaya,West Garo Hills,175.4,710.9,51.8,471,26.1,Agriculture / jhum,6.18,264,5,true,68,High,2026-07-14T06:00:00+05:30
+ML-WGH-02,Tura North slope,25.4588,90.289,Meghalaya,West Garo Hills,175.3,684.6,62.3,706,18.6,Agriculture / jhum,1.02,412,4,true,66,High,2026-07-14T06:00:00+05:30
+ML-WGH-03,Tura South slope,25.5092,90.2368,Meghalaya,West Garo Hills,146.6,421.1,66.6,863,26.5,Open forest,1.4,298,4,false,63,High,2026-07-14T06:00:00+05:30
+ML-RBH-01,Nongpoh Central,25.903,91.877,Meghalaya,Ri Bhoi,111.7,312.5,81.2,429,23.6,Open forest,0.77,245,5,false,56,High,2026-07-14T06:00:00+05:30
+ML-RBH-02,Nongpoh North slope,25.8872,91.8674,Meghalaya,Ri Bhoi,164.5,694.6,68.2,590,14.5,Open forest,0.86,325,3,true,62,High,2026-07-14T06:00:00+05:30
+ML-RBH-03,Nongpoh South slope,25.9613,91.8965,Meghalaya,Ri Bhoi,76.7,338.9,62.9,637,23.6,Open forest,5.29,317,3,false,49,Moderate,2026-07-14T06:00:00+05:30
+ML-SWK-01,Mawkyrwat Central,25.364,91.45,Meghalaya,South West Khasi Hills,120.4,317.5,82.4,1398,30.2,Grassland,3.48,418,9,true,67,High,2026-07-14T06:00:00+05:30
+ML-SWK-02,Mawkyrwat North slope,25.3755,91.45,Meghalaya,South West Khasi Hills,182.7,682.1,90.9,1109,22.4,Grassland,2.47,140,7,true,77,Critical,2026-07-14T06:00:00+05:30
+ML-SWK-03,Mawkyrwat South slope,25.4198,91.4096,Meghalaya,South West Khasi Hills,260,784.1,66.5,1216,27.0,Agriculture / jhum,3.01,153,9,true,80,Critical,2026-07-14T06:00:00+05:30
+AR-TWG-01,Tawang Central,27.586,91.859,Arunachal Pradesh,Tawang,79.0,333.8,21.3,2731,38.9,Barren / rocky,1.38,241,6,false,56,High,2026-07-14T06:00:00+05:30
+AR-TWG-02,Tawang North slope,27.6524,91.8407,Arunachal Pradesh,Tawang,40.6,139.7,37.0,2724,30.8,Agriculture / jhum,2.2,203,4,false,43,Moderate,2026-07-14T06:00:00+05:30
+AR-TWG-03,Tawang South slope,27.5574,91.8192,Arunachal Pradesh,Tawang,40.0,159.5,37.9,2529,31.5,Dense forest,2.19,85,6,false,42,Moderate,2026-07-14T06:00:00+05:30
+AR-WKM-01,Bomdila Central,27.264,92.424,Arunachal Pradesh,West Kameng,92.9,275.5,40.1,2511,41.8,Open forest,1.88,153,5,false,58,High,2026-07-14T06:00:00+05:30
+AR-WKM-02,Bomdila North slope,27.2828,92.3877,Arunachal Pradesh,West Kameng,56.9,220.8,37.9,2316,29.4,Open forest,4.8,119,6,false,48,Moderate,2026-07-14T06:00:00+05:30
+AR-WKM-03,Bomdila South slope,27.2685,92.4236,Arunachal Pradesh,West Kameng,84.6,225.4,33.7,2499,31.6,Open forest,3.26,141,5,false,50,Moderate,2026-07-14T06:00:00+05:30
+AR-PPR-01,Itanagar Central,27.0844,93.6053,Arunachal Pradesh,Papum Pare,13.3,36.1,83.0,331,23.3,Built-up,1.62,768,5,false,39,Moderate,2026-07-14T06:00:00+05:30
+AR-PPR-02,Itanagar North slope,27.0463,93.6332,Arunachal Pradesh,Papum Pare,163.2,515.4,77.9,498,26.3,Built-up,5.02,694,5,false,70,High,2026-07-14T06:00:00+05:30
+AR-PPR-03,Itanagar South slope,27.1293,93.6362,Arunachal Pradesh,Papum Pare,31.6,110.0,74.6,214,31.2,Built-up,0.49,462,5,false,46,Moderate,2026-07-14T06:00:00+05:30
+AR-LSB-01,Ziro Central,27.545,93.831,Arunachal Pradesh,Lower Subansiri,126.3,553.4,44.3,1764,20.8,Agriculture / jhum,4.79,258,2,false,58,High,2026-07-14T06:00:00+05:30
+AR-LSB-02,Ziro North slope,27.5087,93.7642,Arunachal Pradesh,Lower Subansiri,7.3,27.5,44.5,1824,27.2,Agriculture / jhum,3.36,55,3,false,35,Moderate,2026-07-14T06:00:00+05:30
+AR-LSB-03,Ziro South slope,27.54,93.8912,Arunachal Pradesh,Lower Subansiri,85.4,337.0,37.3,1820,21.8,Agriculture / jhum,3.21,75,6,false,51,Moderate,2026-07-14T06:00:00+05:30
+AR-ESG-01,Pasighat Central,28.066,95.326,Arunachal Pradesh,East Siang,118.0,472.9,63.4,184,16.0,Dense forest,5.68,133,6,false,52,Moderate,2026-07-14T06:00:00+05:30
+AR-ESG-02,Pasighat North slope,28.0611,95.3315,Arunachal Pradesh,East Siang,131.1,539.8,50.1,118,24.8,Agriculture / jhum,2.08,384,7,true,61,High,2026-07-14T06:00:00+05:30
+AR-ESG-03,Pasighat South slope,28.1124,95.3072,Arunachal Pradesh,East Siang,186.9,798.4,45.3,164,13.7,Dense forest,3.81,378,3,false,56,High,2026-07-14T06:00:00+05:30
+AR-LHT-01,Tezu Central,27.917,96.17,Arunachal Pradesh,Lohit,140.3,562.0,79.7,15,22.8,Dense forest,2.03,154,7,false,64,High,2026-07-14T06:00:00+05:30
+AR-LHT-02,Tezu North slope,27.9491,96.1368,Arunachal Pradesh,Lohit,173.5,713.1,61.5,15,20.2,Dense forest,0.81,119,7,true,64,High,2026-07-14T06:00:00+05:30
+AR-LHT-03,Tezu South slope,27.8668,96.2207,Arunachal Pradesh,Lohit,149.7,471.3,66.0,180,23.5,Dense forest,1.6,380,3,false,57,High,2026-07-14T06:00:00+05:30
+AS-DHS-01,Haflong Central,25.169,93.017,Assam,Dima Hasao,260,820,86.9,939,23.8,Open forest,4.06,68,4,true,76,Critical,2026-07-14T06:00:00+05:30
+AS-DHS-02,Haflong North slope,25.2364,93.0518,Assam,Dima Hasao,202.1,773.2,47.5,707,23.4,Dense forest,2.56,336,5,false,66,High,2026-07-14T06:00:00+05:30
+AS-DHS-03,Haflong South slope,25.196,93.0022,Assam,Dima Hasao,260,820,47.4,716,27.0,Open forest,2.21,385,7,true,72,High,2026-07-14T06:00:00+05:30
+AS-KMM-01,Guwahati Central,26.1445,91.7362,Assam,Kamrup Metropolitan,9.1,29.8,37.3,322,15.8,Built-up,1.11,322,1,false,24,Low,2026-07-14T06:00:00+05:30
+AS-KMM-02,Guwahati North slope,26.086,91.7112,Assam,Kamrup Metropolitan,134.2,444.5,62.7,15,13.9,Built-up,3.65,1049,4,false,54,Moderate,2026-07-14T06:00:00+05:30
+AS-KMM-03,Guwahati South slope,26.0899,91.7917,Assam,Kamrup Metropolitan,108.9,464.5,56.7,369,22.3,Built-up,2.12,315,6,false,57,High,2026-07-14T06:00:00+05:30
+AS-KAG-01,Diphu Central,25.843,93.432,Assam,Karbi Anglong,70.8,309.1,61.2,290,14.0,Open forest,2.26,287,5,false,42,Moderate,2026-07-14T06:00:00+05:30
+AS-KAG-02,Diphu North slope,25.8269,93.4101,Assam,Karbi Anglong,126.0,460.1,43.4,219,19.5,Agriculture / jhum,1.91,180,4,false,52,Moderate,2026-07-14T06:00:00+05:30
+AS-KAG-03,Diphu South slope,25.8594,93.4671,Assam,Karbi Anglong,109.6,398.6,42.6,15,20.9,Open forest,4.76,138,4,false,48,Moderate,2026-07-14T06:00:00+05:30
+AS-CCH-01,Silchar Central,24.8333,92.7789,Assam,Cachar,114.6,527.1,44.4,28,4.8,Agriculture / jhum,2.07,325,4,false,46,Moderate,2026-07-14T06:00:00+05:30
+AS-CCH-02,Silchar North slope,24.7635,92.7539,Assam,Cachar,27.9,107.3,48.1,15,11.7,Open forest,3.31,165,0,false,25,Low,2026-07-14T06:00:00+05:30
+AS-CCH-03,Silchar South slope,24.8698,92.7318,Assam,Cachar,32.6,130.1,43.5,15,3.9,Agriculture / jhum,5.57,57,0,false,22,Low,2026-07-14T06:00:00+05:30
+AS-SNP-01,Tezpur Central,26.6338,92.8,Assam,Sonitpur,66.5,258.5,67.1,87,12.0,Agriculture / jhum,4.92,202,2,false,39,Moderate,2026-07-14T06:00:00+05:30
+AS-SNP-02,Tezpur North slope,26.6422,92.8185,Assam,Sonitpur,52.7,201.1,23.0,144,6.1,Agriculture / jhum,2.74,217,2,false,26,Low,2026-07-14T06:00:00+05:30
+AS-SNP-03,Tezpur South slope,26.6189,92.733,Assam,Sonitpur,94.4,293.0,62.4,152,6.6,Agriculture / jhum,3.75,197,0,false,38,Moderate,2026-07-14T06:00:00+05:30
+NL-KOH-01,Kohima Central,25.6751,94.1086,Nagaland,Kohima,122.4,415.5,53.4,1443,36.1,Built-up,4.13,1247,7,true,68,High,2026-07-14T06:00:00+05:30
+NL-KOH-02,Kohima North slope,25.6625,94.1615,Nagaland,Kohima,33.5,116.1,55.5,1550,35.9,Dense forest,3.7,126,9,false,48,Moderate,2026-07-14T06:00:00+05:30
+NL-KOH-03,Kohima South slope,25.7029,94.0405,Nagaland,Kohima,140.1,425.4,72.2,1566,26.4,Built-up,0.97,782,7,false,69,High,2026-07-14T06:00:00+05:30
+NL-MKC-01,Mokokchung Central,26.322,94.513,Nagaland,Mokokchung,27.0,88.9,47.8,1569,20.1,Open forest,1.69,305,3,false,35,Moderate,2026-07-14T06:00:00+05:30
+NL-MKC-02,Mokokchung North slope,26.351,94.5185,Nagaland,Mokokchung,9.0,28.6,66.8,1414,34.1,Open forest,0.6,136,4,false,42,Moderate,2026-07-14T06:00:00+05:30
+NL-MKC-03,Mokokchung South slope,26.256,94.5588,Nagaland,Mokokchung,69.2,254.3,65.1,1293,32.0,Dense forest,1.85,145,4,false,51,Moderate,2026-07-14T06:00:00+05:30
+NL-WOK-01,Wokha Central,26.1,94.26,Nagaland,Wokha,94.3,289.6,67.9,1330,22.2,Agriculture / jhum,2.63,206,2,false,52,Moderate,2026-07-14T06:00:00+05:30
+NL-WOK-02,Wokha North slope,26.0936,94.3144,Nagaland,Wokha,76.0,324.2,39.4,1454,32.1,Agriculture / jhum,0.32,57,6,false,54,Moderate,2026-07-14T06:00:00+05:30
+NL-WOK-03,Wokha South slope,26.1179,94.2733,Nagaland,Wokha,19.3,62.2,37.1,1155,28.3,Open forest,1.09,327,3,false,35,Moderate,2026-07-14T06:00:00+05:30
+NL-PHK-01,Phek Central,25.664,94.47,Nagaland,Phek,45.4,179.4,50.5,1555,38.6,Open forest,4.65,191,9,false,53,Moderate,2026-07-14T06:00:00+05:30
+NL-PHK-02,Phek North slope,25.6089,94.508,Nagaland,Phek,10.1,29.1,42.1,1418,35.7,Agriculture / jhum,3.85,209,5,false,40,Moderate,2026-07-14T06:00:00+05:30
+NL-PHK-03,Phek South slope,25.7181,94.499,Nagaland,Phek,33.5,149.3,33.8,1581,34.2,Open forest,4.12,58,4,false,42,Moderate,2026-07-14T06:00:00+05:30
+NL-ZNB-01,Zunheboto Central,25.966,94.516,Nagaland,Zunheboto,85.1,387.6,57.7,1963,31.5,Agriculture / jhum,0.35,337,5,false,60,High,2026-07-14T06:00:00+05:30
+NL-ZNB-02,Zunheboto North slope,25.9678,94.5304,Nagaland,Zunheboto,62.3,213.2,55.7,1782,29.3,Agriculture / jhum,2.63,330,4,false,50,Moderate,2026-07-14T06:00:00+05:30
+NL-ZNB-03,Zunheboto South slope,26.0322,94.5495,Nagaland,Zunheboto,53.8,246.7,31.3,1726,31.1,Agriculture / jhum,2.33,386,4,false,46,Moderate,2026-07-14T06:00:00+05:30
+MN-NNY-01,Noney Central,24.86,93.62,Manipur,Noney,198.3,619.4,64.1,810,27.8,Open forest,5.78,376,8,false,76,Critical,2026-07-14T06:00:00+05:30
+MN-NNY-02,Noney North slope,24.8209,93.6239,Manipur,Noney,221.5,778.1,50.1,896,31.7,Open forest,2.05,251,8,false,76,Critical,2026-07-14T06:00:00+05:30
+MN-NNY-03,Noney South slope,24.8895,93.6704,Manipur,Noney,102.9,365.2,53.8,679,36.9,Dense forest,2.35,384,10,true,61,High,2026-07-14T06:00:00+05:30
+MN-IMW-01,Imphal Central,24.817,93.9368,Manipur,Imphal West,49.7,159.8,36.8,586,14.5,Built-up,3.09,412,4,false,34,Low,2026-07-14T06:00:00+05:30
+MN-IMW-02,Imphal North slope,24.798,94.0038,Manipur,Imphal West,63.1,252.3,62.5,795,9.7,Open forest,5.05,134,1,false,37,Moderate,2026-07-14T06:00:00+05:30
+MN-IMW-03,Imphal South slope,24.8021,93.9904,Manipur,Imphal West,10.5,44.8,36.2,756,16.3,Dense forest,0.91,163,2,false,23,Low,2026-07-14T06:00:00+05:30
+MN-UKH-01,Ukhrul Central,25.1,94.36,Manipur,Ukhrul,87.0,330.5,69.8,1886,26.8,Open forest,1.91,244,4,false,56,High,2026-07-14T06:00:00+05:30
+MN-UKH-02,Ukhrul North slope,25.1022,94.3696,Manipur,Ukhrul,55.7,194.7,31.9,1670,33.1,Open forest,5.44,248,7,false,47,Moderate,2026-07-14T06:00:00+05:30
+MN-UKH-03,Ukhrul South slope,25.1252,94.3449,Manipur,Ukhrul,67.7,187.9,33.9,1773,24.7,Dense forest,1.04,299,3,false,40,Moderate,2026-07-14T06:00:00+05:30
+MN-SNT-01,Senapati Central,25.269,94.021,Manipur,Senapati,7.3,33.3,37.9,1294,20.3,Agriculture / jhum,2.48,368,2,false,29,Low,2026-07-14T06:00:00+05:30
+MN-SNT-02,Senapati North slope,25.2067,94.0221,Manipur,Senapati,101.0,306.3,31.1,1274,29.7,Dense forest,1.22,245,6,false,50,Moderate,2026-07-14T06:00:00+05:30
+MN-SNT-03,Senapati South slope,25.3141,94.0393,Manipur,Senapati,104.3,339.4,53.0,1095,31.0,Dense forest,4.74,318,4,false,54,Moderate,2026-07-14T06:00:00+05:30
+MN-TML-01,Tamenglong Central,24.99,93.49,Manipur,Tamenglong,200.7,526.5,81.9,1198,26.0,Dense forest,2.88,308,4,true,73,High,2026-07-14T06:00:00+05:30
+MN-TML-02,Tamenglong North slope,25.0229,93.4263,Manipur,Tamenglong,118.4,403.4,63.6,1231,35.4,Dense forest,1.44,77,7,true,64,High,2026-07-14T06:00:00+05:30
+MN-TML-03,Tamenglong South slope,24.9759,93.4806,Manipur,Tamenglong,225.4,819.6,58.1,1385,32.0,Dense forest,0.49,276,9,true,78,Critical,2026-07-14T06:00:00+05:30
+MZ-AZL-01,Aizawl Central,23.7271,92.7176,Mizoram,Aizawl,138.3,554.5,71.8,1052,28.4,Built-up,4.05,217,8,false,73,High,2026-07-14T06:00:00+05:30
+MZ-AZL-02,Aizawl North slope,23.7257,92.7783,Mizoram,Aizawl,214.8,615.6,66.3,1020,31.4,Dense forest,0.38,195,8,true,78,Critical,2026-07-14T06:00:00+05:30
+MZ-AZL-03,Aizawl South slope,23.6654,92.7583,Mizoram,Aizawl,183.4,820,80.7,1099,27.0,Built-up,4.01,751,4,false,77,Critical,2026-07-14T06:00:00+05:30
+MZ-LGL-01,Lunglei Central,22.88,92.73,Mizoram,Lunglei,18.2,83.0,61.2,1221,34.6,Open forest,0.25,414,8,false,47,Moderate,2026-07-14T06:00:00+05:30
+MZ-LGL-02,Lunglei North slope,22.893,92.6892,Mizoram,Lunglei,125.3,543.1,38.8,984,29.2,Open forest,3.67,119,6,false,62,High,2026-07-14T06:00:00+05:30
+MZ-LGL-03,Lunglei South slope,22.8181,92.7426,Mizoram,Lunglei,67.0,218.7,43.9,1123,29.5,Dense forest,2.78,59,4,false,45,Moderate,2026-07-14T06:00:00+05:30
+MZ-CPH-01,Champhai Central,23.456,93.328,Mizoram,Champhai,31.7,106.6,46.3,1507,24.6,Agriculture / jhum,5.73,194,2,false,38,Moderate,2026-07-14T06:00:00+05:30
+MZ-CPH-02,Champhai North slope,23.4135,93.3816,Mizoram,Champhai,93.0,362.7,59.4,1869,33.1,Open forest,0.66,396,8,false,62,High,2026-07-14T06:00:00+05:30
+MZ-CPH-03,Champhai South slope,23.412,93.3269,Mizoram,Champhai,72.7,317.1,68.0,1869,28.5,Open forest,1.56,43,3,false,54,Moderate,2026-07-14T06:00:00+05:30
+MZ-KLS-01,Kolasib Central,24.224,92.676,Mizoram,Kolasib,8.0,33.4,57.3,637,30.5,Open forest,4.18,372,6,false,38,Moderate,2026-07-14T06:00:00+05:30
+MZ-KLS-02,Kolasib North slope,24.2774,92.692,Mizoram,Kolasib,54.2,202.6,49.5,508,21.4,Open forest,3.95,183,3,false,39,Moderate,2026-07-14T06:00:00+05:30
+MZ-KLS-03,Kolasib South slope,24.1843,92.7417,Mizoram,Kolasib,85.9,292.6,52.2,610,27.0,Open forest,1.65,87,4,false,49,Moderate,2026-07-14T06:00:00+05:30
+MZ-SCP-01,Serchhip Central,23.3,92.85,Mizoram,Serchhip,149.8,489.2,57.5,825,33.1,Agriculture / jhum,0.66,65,4,true,67,High,2026-07-14T06:00:00+05:30
+MZ-SCP-02,Serchhip North slope,23.2797,92.8738,Mizoram,Serchhip,154.6,692.5,34.2,1246,26.3,Agriculture / jhum,4.85,363,5,true,65,High,2026-07-14T06:00:00+05:30
+MZ-SCP-03,Serchhip South slope,23.2941,92.8839,Mizoram,Serchhip,94.7,385.9,69.5,920,29.4,Agriculture / jhum,4.67,266,8,true,63,High,2026-07-14T06:00:00+05:30
+TR-WTR-01,Agartala Central,23.8315,91.2868,Tripura,West Tripura,112.6,468.6,49.0,191,3.3,Built-up,5.63,765,3,false,44,Moderate,2026-07-14T06:00:00+05:30
+TR-WTR-02,Agartala North slope,23.7671,91.3071,Tripura,West Tripura,94.6,304.9,71.4,235,3,Built-up,5.61,643,0,false,39,Moderate,2026-07-14T06:00:00+05:30
+TR-WTR-03,Agartala South slope,23.8103,91.334,Tripura,West Tripura,47.9,126.2,53.1,15,10.2,Built-up,0.61,502,4,false,33,Low,2026-07-14T06:00:00+05:30
+TR-DHL-01,Ambassa Central,23.93,91.85,Tripura,Dhalai,155.1,452.3,76.5,350,23.1,Open forest,3.08,68,5,false,63,High,2026-07-14T06:00:00+05:30
+TR-DHL-02,Ambassa North slope,23.9049,91.818,Tripura,Dhalai,130.4,554.3,38.6,360,25.5,Open forest,2.67,323,3,false,56,High,2026-07-14T06:00:00+05:30
+TR-DHL-03,Ambassa South slope,23.9447,91.9181,Tripura,Dhalai,15.1,51.9,36.1,15,17.1,Dense forest,3.41,130,4,false,24,Low,2026-07-14T06:00:00+05:30
+TR-NTR-01,Dharmanagar Central,24.37,92.17,Tripura,North Tripura,64.7,180.3,37.4,212,18.1,Agriculture / jhum,4.26,181,6,false,38,Moderate,2026-07-14T06:00:00+05:30
+TR-NTR-02,Dharmanagar North slope,24.394,92.1779,Tripura,North Tripura,88.1,275.2,47.5,15,12.6,Dense forest,4.04,252,1,false,35,Moderate,2026-07-14T06:00:00+05:30
+TR-NTR-03,Dharmanagar South slope,24.3553,92.123,Tripura,North Tripura,49.2,139.8,64.6,36,14.8,Agriculture / jhum,2.44,334,2,false,35,Moderate,2026-07-14T06:00:00+05:30
+TR-GMT-01,Udaipur Central,23.533,91.487,Tripura,Gomati,96.3,354.9,26.8,15,9.8,Agriculture / jhum,3.44,73,3,false,38,Moderate,2026-07-14T06:00:00+05:30
+TR-GMT-02,Udaipur North slope,23.4814,91.4679,Tripura,Gomati,28.7,75.6,66.8,15,3.8,Agriculture / jhum,0.91,362,0,false,25,Low,2026-07-14T06:00:00+05:30
+TR-GMT-03,Udaipur South slope,23.4863,91.5104,Tripura,Gomati,107.4,379.1,26.6,39,11.6,Open forest,5.14,314,1,false,38,Moderate,2026-07-14T06:00:00+05:30

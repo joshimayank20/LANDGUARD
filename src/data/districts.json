@@ -1,0 +1,322 @@
+[
+ {
+  "state": "Sikkim",
+  "district": "East Sikkim",
+  "code": "ESK",
+  "hq": "Gangtok",
+  "latitude": 27.3314,
+  "longitude": 88.6138
+ },
+ {
+  "state": "Sikkim",
+  "district": "North Sikkim",
+  "code": "NSK",
+  "hq": "Mangan",
+  "latitude": 27.509,
+  "longitude": 88.529
+ },
+ {
+  "state": "Sikkim",
+  "district": "South Sikkim",
+  "code": "SSK",
+  "hq": "Namchi",
+  "latitude": 27.167,
+  "longitude": 88.364
+ },
+ {
+  "state": "Sikkim",
+  "district": "West Sikkim",
+  "code": "WSK",
+  "hq": "Gyalshing",
+  "latitude": 27.289,
+  "longitude": 88.258
+ },
+ {
+  "state": "Sikkim",
+  "district": "Pakyong",
+  "code": "PKY",
+  "hq": "Pakyong",
+  "latitude": 27.239,
+  "longitude": 88.596
+ },
+ {
+  "state": "Meghalaya",
+  "district": "East Khasi Hills",
+  "code": "EKH",
+  "hq": "Shillong",
+  "latitude": 25.5788,
+  "longitude": 91.8933
+ },
+ {
+  "state": "Meghalaya",
+  "district": "West Jaintia Hills",
+  "code": "WJH",
+  "hq": "Jowai",
+  "latitude": 25.45,
+  "longitude": 92.2
+ },
+ {
+  "state": "Meghalaya",
+  "district": "West Garo Hills",
+  "code": "WGH",
+  "hq": "Tura",
+  "latitude": 25.514,
+  "longitude": 90.22
+ },
+ {
+  "state": "Meghalaya",
+  "district": "Ri Bhoi",
+  "code": "RBH",
+  "hq": "Nongpoh",
+  "latitude": 25.903,
+  "longitude": 91.877
+ },
+ {
+  "state": "Meghalaya",
+  "district": "South West Khasi Hills",
+  "code": "SWK",
+  "hq": "Mawkyrwat",
+  "latitude": 25.364,
+  "longitude": 91.45
+ },
+ {
+  "state": "Arunachal Pradesh",
+  "district": "Tawang",
+  "code": "TWG",
+  "hq": "Tawang",
+  "latitude": 27.586,
+  "longitude": 91.859
+ },
+ {
+  "state": "Arunachal Pradesh",
+  "district": "West Kameng",
+  "code": "WKM",
+  "hq": "Bomdila",
+  "latitude": 27.264,
+  "longitude": 92.424
+ },
+ {
+  "state": "Arunachal Pradesh",
+  "district": "Papum Pare",
+  "code": "PPR",
+  "hq": "Itanagar",
+  "latitude": 27.0844,
+  "longitude": 93.6053
+ },
+ {
+  "state": "Arunachal Pradesh",
+  "district": "Lower Subansiri",
+  "code": "LSB",
+  "hq": "Ziro",
+  "latitude": 27.545,
+  "longitude": 93.831
+ },
+ {
+  "state": "Arunachal Pradesh",
+  "district": "East Siang",
+  "code": "ESG",
+  "hq": "Pasighat",
+  "latitude": 28.066,
+  "longitude": 95.326
+ },
+ {
+  "state": "Arunachal Pradesh",
+  "district": "Lohit",
+  "code": "LHT",
+  "hq": "Tezu",
+  "latitude": 27.917,
+  "longitude": 96.17
+ },
+ {
+  "state": "Assam",
+  "district": "Dima Hasao",
+  "code": "DHS",
+  "hq": "Haflong",
+  "latitude": 25.169,
+  "longitude": 93.017
+ },
+ {
+  "state": "Assam",
+  "district": "Kamrup Metropolitan",
+  "code": "KMM",
+  "hq": "Guwahati",
+  "latitude": 26.1445,
+  "longitude": 91.7362
+ },
+ {
+  "state": "Assam",
+  "district": "Karbi Anglong",
+  "code": "KAG",
+  "hq": "Diphu",
+  "latitude": 25.843,
+  "longitude": 93.432
+ },
+ {
+  "state": "Assam",
+  "district": "Cachar",
+  "code": "CCH",
+  "hq": "Silchar",
+  "latitude": 24.8333,
+  "longitude": 92.7789
+ },
+ {
+  "state": "Assam",
+  "district": "Sonitpur",
+  "code": "SNP",
+  "hq": "Tezpur",
+  "latitude": 26.6338,
+  "longitude": 92.8
+ },
+ {
+  "state": "Nagaland",
+  "district": "Kohima",
+  "code": "KOH",
+  "hq": "Kohima",
+  "latitude": 25.6751,
+  "longitude": 94.1086
+ },
+ {
+  "state": "Nagaland",
+  "district": "Mokokchung",
+  "code": "MKC",
+  "hq": "Mokokchung",
+  "latitude": 26.322,
+  "longitude": 94.513
+ },
+ {
+  "state": "Nagaland",
+  "district": "Wokha",
+  "code": "WOK",
+  "hq": "Wokha",
+  "latitude": 26.1,
+  "longitude": 94.26
+ },
+ {
+  "state": "Nagaland",
+  "district": "Phek",
+  "code": "PHK",
+  "hq": "Phek",
+  "latitude": 25.664,
+  "longitude": 94.47
+ },
+ {
+  "state": "Nagaland",
+  "district": "Zunheboto",
+  "code": "ZNB",
+  "hq": "Zunheboto",
+  "latitude": 25.966,
+  "longitude": 94.516
+ },
+ {
+  "state": "Manipur",
+  "district": "Noney",
+  "code": "NNY",
+  "hq": "Noney",
+  "latitude": 24.86,
+  "longitude": 93.62
+ },
+ {
+  "state": "Manipur",
+  "district": "Imphal West",
+  "code": "IMW",
+  "hq": "Imphal",
+  "latitude": 24.817,
+  "longitude": 93.9368
+ },
+ {
+  "state": "Manipur",
+  "district": "Ukhrul",
+  "code": "UKH",
+  "hq": "Ukhrul",
+  "latitude": 25.1,
+  "longitude": 94.36
+ },
+ {
+  "state": "Manipur",
+  "district": "Senapati",
+  "code": "SNT",
+  "hq": "Senapati",
+  "latitude": 25.269,
+  "longitude": 94.021
+ },
+ {
+  "state": "Manipur",
+  "district": "Tamenglong",
+  "code": "TML",
+  "hq": "Tamenglong",
+  "latitude": 24.99,
+  "longitude": 93.49
+ },
+ {
+  "state": "Mizoram",
+  "district": "Aizawl",
+  "code": "AZL",
+  "hq": "Aizawl",
+  "latitude": 23.7271,
+  "longitude": 92.7176
+ },
+ {
+  "state": "Mizoram",
+  "district": "Lunglei",
+  "code": "LGL",
+  "hq": "Lunglei",
+  "latitude": 22.88,
+  "longitude": 92.73
+ },
+ {
+  "state": "Mizoram",
+  "district": "Champhai",
+  "code": "CPH",
+  "hq": "Champhai",
+  "latitude": 23.456,
+  "longitude": 93.328
+ },
+ {
+  "state": "Mizoram",
+  "district": "Kolasib",
+  "code": "KLS",
+  "hq": "Kolasib",
+  "latitude": 24.224,
+  "longitude": 92.676
+ },
+ {
+  "state": "Mizoram",
+  "district": "Serchhip",
+  "code": "SCP",
+  "hq": "Serchhip",
+  "latitude": 23.3,
+  "longitude": 92.85
+ },
+ {
+  "state": "Tripura",
+  "district": "West Tripura",
+  "code": "WTR",
+  "hq": "Agartala",
+  "latitude": 23.8315,
+  "longitude": 91.2868
+ },
+ {
+  "state": "Tripura",
+  "district": "Dhalai",
+  "code": "DHL",
+  "hq": "Ambassa",
+  "latitude": 23.93,
+  "longitude": 91.85
+ },
+ {
+  "state": "Tripura",
+  "district": "North Tripura",
+  "code": "NTR",
+  "hq": "Dharmanagar",
+  "latitude": 24.37,
+  "longitude": 92.17
+ },
+ {
+  "state": "Tripura",
+  "district": "Gomati",
+  "code": "GMT",
+  "hq": "Udaipur",
+  "latitude": 23.533,
+  "longitude": 91.487
+ }
+]

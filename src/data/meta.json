@@ -1,0 +1,13 @@
+{
+ "dataset": "LANDGUARD demonstration dataset v1",
+ "snapshot": "2026-07-14T06:00:00+05:30",
+ "disclaimer": "All telemetry, risk scores, alerts and incidents are illustrative demonstration data generated for SIH26001. District coordinates are approximate real locations. Not sourced from IMD, GSI, NDMA or any official agency.",
+ "counts": {
+  "districts": 40,
+  "zones": 120,
+  "roads": 12,
+  "stations": 13,
+  "history": 366,
+  "alerts": 18
+ }
+}
